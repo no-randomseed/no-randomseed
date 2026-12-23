@@ -1,8 +1,11 @@
 # PDF Synthetic Chart Forensics
 
 Agent skill (`SKILL.md`) and standalone zero-dependency Python scanner (`scripts/pdf_chart_forensics.py`) for auditing PDF papers to detect charts whose plotted data is synthetically generated via pseudo-random number generators (PRNGs) or parametric formulas.
+
+
 > [!WARNING]
-> NOTE: False positive is likely due to random jitter, on-grid plot, toy examples, etc. ALWAYS USE HUMAN CHECK FOR THE RESULTS.
+> NOTE: A false positive is likely due to random jitter, on-grid plot, toy examples, etc. ALWAYS USE A HUMAN TO CHECK FOR THE FINAL RESULTS TO CLAIM AGAINST A SPECIFIC PAPER.
+
 
 ## Requirements
 
